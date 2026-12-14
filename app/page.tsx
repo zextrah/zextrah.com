@@ -6,7 +6,7 @@ import { MusicPlayer } from "@/components/music-player"
 import Image from "next/image"
 
 // 🎯 CUSTOMIZE: Change your rotating phrases here
-const PHRASES = ["24", "aircraft engineer", "american airlines", "roblox scripter", "fivem developer"]
+const PHRASES = ["25", "aircraft technician", "roblox developer"]
 
 export default function Home() {
   const [showIntro, setShowIntro] = useState(true)
